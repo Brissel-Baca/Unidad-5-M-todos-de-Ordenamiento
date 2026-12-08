@@ -1,6 +1,6 @@
 # Unidad-5-M-todos-de-Ordenamiento
 
-Nombre: Brissel Alejandra Baca Garciay Priscila Guadalupe Pérez peña
+Nombre: Brissel Alejandra Baca Garcia y Priscila Guadalupe Pérez peña
 
 Num. de control: 25410143 y 25410169
 
